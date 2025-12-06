@@ -1,0 +1,243 @@
+{
+  "LoginForm": {
+    "welcome": "Welcome back",
+    "loginTypes": "Login with your Wallet or Google account",
+    "loginWallet": "Login with your wallet",
+    "loginGoogle": "Login with Google",
+    "orContinue": "Or continue with",
+    "forgotPassword": "Forgot your password?",
+    "password": "Password",
+    "noAccount": "No account yet?",
+    "signUp": "Sign up",
+    "loginFailed": "Login failed",
+    "unexpectedError": "An unexpected error occurred",
+    "loggingIn": "Logging in..."
+  },
+  "SignupForm": {
+    "title": "Create your account",
+    "description": "Enter your email below to create your account",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "John Doe",
+    "email": "Email",
+    "emailPlaceholder": "m@example.com",
+    "password": "Password",
+    "confirmPassword": "Confirm",
+    "passwordRequirement": "Must be at least 8 characters long.",
+    "createAccount": "Create Account",
+    "alreadyHaveAccount": "Already have an account?",
+    "signIn": "Sign in",
+    "termsText": "By clicking continue, you agree to our",
+    "termsOfService": "Terms of Service",
+    "and": "and",
+    "privacyPolicy": "Privacy Policy",
+    "passwordMismatch": "Passwords do not match",
+    "signupFailed": "Sign up failed",
+    "unexpectedError": "An unexpected error occurred",
+    "creatingAccount": "Creating account...",
+    "signupWithGoogle": "Sign up with Google"
+  },
+  "Navigation": {
+    "home": "Home",
+    "apps": "Apps",
+    "dashboard": "Dashboard",
+    "deploy": "Deploy",
+    "automation": "Automation",
+    "help": "Help",
+    "decor": "Simple Deploy"
+  },
+  "Common": {
+    "logout": "Logout",
+    "language": "Language",
+    "login": "Login",
+    "signup": "Sign Up"
+  },
+  "Landing": {
+    "hero": {
+      "title": "Deploy Open Source Apps in Minutes",
+      "description": "No DevOps knowledge required. Choose from hundreds of pre-configured applications, deploy with one click, and manage everything from a simple dashboard.",
+      "browseApps": "Browse Apps",
+      "getStarted": "Get Started"
+    },
+    "features": {
+      "oneClick": {
+        "title": "One-Click Deployment",
+        "description": "Deploy WordPress, Ghost, Moodle, and 200+ other apps instantly. No configuration files or terminal commands needed."
+      },
+      "managed": {
+        "title": "Fully Managed",
+        "description": "Automatic updates, backups, SSL certificates, and monitoring. Focus on your content, we handle the infrastructure."
+      },
+      "noSkills": {
+        "title": "No Technical Skills",
+        "description": "Designed for creators, businesses, and teams who want powerful apps without the complexity of server management."
+      }
+    },
+    "cta": {
+      "title": "Ready to Get Started?",
+      "description": "Join thousands of users who deploy and manage their apps effortlessly.",
+      "explore": "Explore Applications"
+    },
+    "softwareExamples": {
+      "title": "Popular Applications",
+      "description": "Deploy these applications with one click",
+      "deployNow": "Deploy Now",
+      "signupToDeploy": "Sign Up to Deploy",
+      "viewAll": "View All Applications"
+    },
+    "videoDemo": {
+      "title": "Watch Video Demo",
+      "description": "Learn how to deploy and manage your applications in minutes"
+    }
+  },
+  "Gallery": {
+    "title": "Application Gallery",
+    "description": "Discover and deploy over 200 open-source applications with just one click. No setup required, ready to use in minutes.",
+    "search": "Search applications...",
+    "showing": "Showing {count} application",
+    "showingPlural": "Showing {count} applications",
+    "categories": {
+      "all": "All",
+      "cms": "CMS",
+      "ecommerce": "E-commerce",
+      "education": "Education",
+      "productivity": "Productivity",
+      "community": "Community"
+    },
+    "cta": {
+      "title": "Ready to Deploy?",
+      "description": "Create your account and start deploying applications in minutes.",
+      "getStarted": "Get Started Free"
+    }
+  },
+  "Dashboard": {
+    "title": "Your Services",
+    "description": "Manage and monitor your deployed applications",
+    "deployNew": "Deploy a New App",
+    "search": "Search services...",
+    "noServices": "No services found",
+    "noServicesDescription": "Get started by deploying your first app",
+    "adjustSearch": "Try adjusting your search terms",
+    "deployFirst": "Deploy Your First App",
+    "quickOverview": "Quick Overview",
+    "servicesLive": "Services Live",
+    "currentlyDeploying": "Currently Deploying",
+    "averageUptime": "Average Uptime"
+  },
+  "Dashboard": {
+    "title": "Your Services",
+    "description": "Manage and monitor your deployed applications",
+    "deployNewApp": "Deploy a New App",
+    "searchPlaceholder": "Search services...",
+    "noServicesFound": "No services found",
+    "adjustSearch": "Try adjusting your search terms",
+    "getStarted": "Get started by deploying your first app",
+    "deployFirstApp": "Deploy Your First App",
+    "quickOverview": "Quick Overview",
+    "servicesLive": "Services Live",
+    "currentlyDeploying": "Currently Deploying",
+    "averageUptime": "Average Uptime"
+  },
+  "Gallery": {
+    "title": "Application Gallery",
+    "description": "Discover and deploy over 200 open-source applications with just one click. No setup required, ready to use in minutes.",
+    "searchPlaceholder": "Search applications...",
+    "showing": "Showing",
+    "application": "application",
+    "applications": "applications",
+    "readyToDeploy": "Ready to Deploy?",
+    "ctaDescription": "Create your account and start deploying applications in minutes.",
+    "getStartedFree": "Get Started Free"
+  },
+  "ServiceOverview": {
+    "serviceNotFound": "Service Not Found",
+    "backToDashboard": "Back to Dashboard",
+    "copiedTitle": "{label} copied!",
+    "copiedDescription": "The {label} has been copied to your clipboard.",
+    "statusLive": "Live",
+    "openApp": "Open App",
+    "regenerateAccess": "Regenerate Access",
+    "removeService": "Remove Service",
+    "tabOverview": "Overview",
+    "tabAccess": "Access",
+    "tabEvents": "Recent Events",
+    "tabDomain": "Domain",
+    "uptime": "Uptime",
+    "daysActive": "days active",
+    "lastBackup": "Last Backup",
+    "automaticBackups": "Automatic backups enabled",
+    "region": "Region",
+    "lowLatency": "Low latency deployment",
+    "serviceInformation": "Service Information",
+    "template": "Template",
+    "status": "Status",
+    "deployed": "Deployed",
+    "daysAgo": "days ago",
+    "serviceURL": "Service URL",
+    "accessCredentials": "Access Credentials",
+    "username": "Username",
+    "password": "Password",
+    "show": "Show",
+    "hide": "Hide",
+    "credentialsWarning": "Use these credentials to access your {template} admin panel. Keep them secure and don't share them with unauthorized users.",
+    "recentEvents": "Recent Events",
+    "customDomain": "Custom Domain",
+    "domainActive": "Custom domain is active and configured",
+    "dnsConfiguration": "DNS Configuration",
+    "noCustomDomain": "No Custom Domain Configured",
+    "currentlyAccessible": "Your service is currently accessible at {url}",
+    "configureDomain": "Configure Custom Domain"
+  },
+  "NotFound": {
+    "message": "Oops! Page not found",
+    "returnHome": "Return to Home"
+  },
+  "Deploy": {
+    "backToDashboard": "Back to Dashboard",
+    "title": "Deploy a New App",
+    "description": "Get your application running in just a few steps",
+    "steps": {
+      "chooseTemplate": "Choose Template",
+      "basicSetup": "Basic Setup",
+      "reviewLaunch": "Review & Launch"
+    },
+    "template": {
+      "title": "Choose from Templates",
+      "search": "Search templates...",
+      "noResults": "No templates found"
+    },
+    "setup": {
+      "title": "Basic Setup",
+      "serviceName": "Service Name",
+      "serviceNamePlaceholder": "e.g., My Blog",
+      "serviceNameHelp": "This will be used to identify your service",
+      "region": "Region",
+      "regionPlaceholder": "Select a region",
+      "customDomain": "Custom Domain",
+      "customDomainPlaceholder": "yourdomain.com",
+      "customDomainHelp": "Optional: Use your own domain name"
+    },
+    "review": {
+      "title": "Review & Launch",
+      "template": "Template",
+      "serviceName": "Service Name",
+      "region": "Region",
+      "domain": "Domain",
+      "autogenerated": "Auto-generated",
+      "deploymentTime": "Estimated deployment time: 2-5 minutes",
+      "readyToDeploy": "Ready to deploy your application?"
+    },
+    "buttons": {
+      "next": "Next",
+      "back": "Back",
+      "deploy": "Deploy Now",
+      "deploying": "Deploying..."
+    },
+    "regions": {
+      "usEast": "US East (Virginia)",
+      "usWest": "US West (California)",
+      "euWest": "EU West (Ireland)",
+      "apSouth": "Asia Pacific (Singapore)"
+    }
+  }
+}
+

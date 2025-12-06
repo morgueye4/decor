@@ -1,0 +1,243 @@
+{
+  "LoginForm": {
+    "welcome": "Bon retour",
+    "loginTypes": "Connectez-vous avec votre portefeuille ou compte Google",
+    "loginWallet": "Se connecter avec votre portefeuille",
+    "loginGoogle": "Se connecter avec Google",
+    "orContinue": "Ou continuer avec",
+    "forgotPassword": "Mot de passe oublié?",
+    "password": "Mot de passe",
+    "noAccount": "Pas encore de compte?",
+    "signUp": "S'inscrire",
+    "loginFailed": "Échec de la connexion",
+    "unexpectedError": "Une erreur inattendue s'est produite",
+    "loggingIn": "Connexion en cours..."
+  },
+  "SignupForm": {
+    "title": "Créer votre compte",
+    "description": "Entrez votre email ci-dessous pour créer votre compte",
+    "fullName": "Nom complet",
+    "fullNamePlaceholder": "Jean Dupont",
+    "email": "Email",
+    "emailPlaceholder": "m@exemple.com",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer",
+    "passwordRequirement": "Doit contenir au moins 8 caractères.",
+    "createAccount": "Créer un compte",
+    "alreadyHaveAccount": "Vous avez déjà un compte?",
+    "signIn": "Se connecter",
+    "termsText": "En cliquant sur continuer, vous acceptez nos",
+    "termsOfService": "Conditions d'utilisation",
+    "and": "et",
+    "privacyPolicy": "Politique de confidentialité",
+    "passwordMismatch": "Les mots de passe ne correspondent pas",
+    "signupFailed": "Échec de l'inscription",
+    "unexpectedError": "Une erreur inattendue s'est produite",
+    "creatingAccount": "Création du compte...",
+    "signupWithGoogle": "S'inscrire avec Google"
+  },
+  "Navigation": {
+    "home": "Accueil",
+    "apps": "Applications",
+    "dashboard": "Tableau de bord",
+    "deploy": "Déployer",
+    "automation": "Automatisation",
+    "help": "Aide",
+    "decor": "Déploiement Simple"
+  },
+  "Common": {
+    "logout": "Déconnexion",
+    "language": "Langue",
+    "login": "Connexion",
+    "signup": "S'inscrire"
+  },
+  "Landing": {
+    "hero": {
+      "title": "Déployez des applications open source en quelques minutes",
+      "description": "Aucune connaissance DevOps requise. Choisissez parmi des centaines d'applications préconfigurées, déployez en un clic et gérez tout depuis un tableau de bord simple.",
+      "browseApps": "Parcourir les applications",
+      "getStarted": "Commencer"
+    },
+    "features": {
+      "oneClick": {
+        "title": "Déploiement en un clic",
+        "description": "Déployez WordPress, Ghost, Moodle et plus de 200 autres applications instantanément. Aucun fichier de configuration ou commande terminal nécessaire."
+      },
+      "managed": {
+        "title": "Entièrement géré",
+        "description": "Mises à jour automatiques, sauvegardes, certificats SSL et surveillance. Concentrez-vous sur votre contenu, nous gérons l'infrastructure."
+      },
+      "noSkills": {
+        "title": "Aucune compétence technique",
+        "description": "Conçu pour les créateurs, les entreprises et les équipes qui veulent des applications puissantes sans la complexité de la gestion de serveur."
+      }
+    },
+    "cta": {
+      "title": "Prêt à commencer?",
+      "description": "Rejoignez des milliers d'utilisateurs qui déploient et gèrent leurs applications sans effort.",
+      "explore": "Explorer les applications"
+    },
+    "softwareExamples": {
+      "title": "Applications populaires",
+      "description": "Déployez ces applications en un clic",
+      "deployNow": "Déployer maintenant",
+      "signupToDeploy": "S'inscrire pour déployer",
+      "viewAll": "Voir toutes les applications"
+    },
+    "videoDemo": {
+      "title": "Regarder la démo vidéo",
+      "description": "Apprenez à déployer et gérer vos applications en quelques minutes"
+    }
+  },
+  "Gallery": {
+    "title": "Galerie d'applications",
+    "description": "Découvrez et déployez plus de 200 applications open source en un seul clic. Aucune configuration requise, prêt à l'emploi en quelques minutes.",
+    "search": "Rechercher des applications...",
+    "showing": "Affichage de {count} application",
+    "showingPlural": "Affichage de {count} applications",
+    "categories": {
+      "all": "Tout",
+      "cms": "CMS",
+      "ecommerce": "E-commerce",
+      "education": "Éducation",
+      "productivity": "Productivité",
+      "community": "Communauté"
+    },
+    "cta": {
+      "title": "Prêt à déployer?",
+      "description": "Créez votre compte et commencez à déployer des applications en quelques minutes.",
+      "getStarted": "Commencer gratuitement"
+    }
+  },
+  "Dashboard": {
+    "title": "Vos services",
+    "description": "Gérez et surveillez vos applications déployées",
+    "deployNew": "Déployer une nouvelle application",
+    "search": "Rechercher des services...",
+    "noServices": "Aucun service trouvé",
+    "noServicesDescription": "Commencez par déployer votre première application",
+    "adjustSearch": "Essayez d'ajuster vos termes de recherche",
+    "deployFirst": "Déployez votre première application",
+    "quickOverview": "Aperçu rapide",
+    "servicesLive": "Services en ligne",
+    "currentlyDeploying": "En cours de déploiement",
+    "averageUptime": "Disponibilité moyenne"
+  },
+  "Dashboard": {
+    "title": "Vos Services",
+    "description": "Gérez et surveillez vos applications déployées",
+    "deployNewApp": "Déployer une nouvelle application",
+    "searchPlaceholder": "Rechercher des services...",
+    "noServicesFound": "Aucun service trouvé",
+    "adjustSearch": "Essayez d'ajuster vos termes de recherche",
+    "getStarted": "Commencez par déployer votre première application",
+    "deployFirstApp": "Déployer votre première application",
+    "quickOverview": "Aperçu rapide",
+    "servicesLive": "Services en ligne",
+    "currentlyDeploying": "En cours de déploiement",
+    "averageUptime": "Disponibilité moyenne"
+  },
+  "Gallery": {
+    "title": "Galerie d'applications",
+    "description": "Découvrez et déployez plus de 200 applications open-source en un seul clic. Aucune configuration requise, prêt à l'emploi en quelques minutes.",
+    "searchPlaceholder": "Rechercher des applications...",
+    "showing": "Affichage de",
+    "application": "application",
+    "applications": "applications",
+    "readyToDeploy": "Prêt à déployer ?",
+    "ctaDescription": "Créez votre compte et commencez à déployer des applications en quelques minutes.",
+    "getStartedFree": "Commencer gratuitement"
+  },
+  "ServiceOverview": {
+    "serviceNotFound": "Service introuvable",
+    "backToDashboard": "Retour au tableau de bord",
+    "copiedTitle": "{label} copié !",
+    "copiedDescription": "Le {label} a été copié dans votre presse-papiers.",
+    "statusLive": "En ligne",
+    "openApp": "Ouvrir l'application",
+    "regenerateAccess": "Régénérer l'accès",
+    "removeService": "Supprimer le service",
+    "tabOverview": "Aperçu",
+    "tabAccess": "Accès",
+    "tabEvents": "Événements récents",
+    "tabDomain": "Domaine",
+    "uptime": "Disponibilité",
+    "daysActive": "jours actifs",
+    "lastBackup": "Dernière sauvegarde",
+    "automaticBackups": "Sauvegardes automatiques activées",
+    "region": "Région",
+    "lowLatency": "Déploiement à faible latence",
+    "serviceInformation": "Informations sur le service",
+    "template": "Modèle",
+    "status": "Statut",
+    "deployed": "Déployé",
+    "daysAgo": "il y a jours",
+    "serviceURL": "URL du service",
+    "accessCredentials": "Identifiants d'accès",
+    "username": "Nom d'utilisateur",
+    "password": "Mot de passe",
+    "show": "Afficher",
+    "hide": "Masquer",
+    "credentialsWarning": "Utilisez ces identifiants pour accéder à votre panneau d'administration {template}. Gardez-les en sécurité et ne les partagez pas avec des utilisateurs non autorisés.",
+    "recentEvents": "Événements récents",
+    "customDomain": "Domaine personnalisé",
+    "domainActive": "Le domaine personnalisé est actif et configuré",
+    "dnsConfiguration": "Configuration DNS",
+    "noCustomDomain": "Aucun domaine personnalisé configuré",
+    "currentlyAccessible": "Votre service est actuellement accessible à {url}",
+    "configureDomain": "Configurer un domaine personnalisé"
+  },
+  "NotFound": {
+    "message": "Oups ! Page introuvable",
+    "returnHome": "Retour à l'accueil"
+  },
+  "Deploy": {
+    "backToDashboard": "Retour au tableau de bord",
+    "title": "Déployer une nouvelle application",
+    "description": "Lancez votre application en quelques étapes",
+    "steps": {
+      "chooseTemplate": "Choisir un modèle",
+      "basicSetup": "Configuration de base",
+      "reviewLaunch": "Vérifier et lancer"
+    },
+    "template": {
+      "title": "Choisir parmi les modèles",
+      "search": "Rechercher des modèles...",
+      "noResults": "Aucun modèle trouvé"
+    },
+    "setup": {
+      "title": "Configuration de base",
+      "serviceName": "Nom du service",
+      "serviceNamePlaceholder": "ex: Mon Blog",
+      "serviceNameHelp": "Ceci sera utilisé pour identifier votre service",
+      "region": "Région",
+      "regionPlaceholder": "Sélectionner une région",
+      "customDomain": "Domaine personnalisé",
+      "customDomainPlaceholder": "votredomaine.com",
+      "customDomainHelp": "Optionnel: Utilisez votre propre nom de domaine"
+    },
+    "review": {
+      "title": "Vérifier et lancer",
+      "template": "Modèle",
+      "serviceName": "Nom du service",
+      "region": "Région",
+      "domain": "Domaine",
+      "autogenerated": "Généré automatiquement",
+      "deploymentTime": "Temps de déploiement estimé: 2-5 minutes",
+      "readyToDeploy": "Prêt à déployer votre application?"
+    },
+    "buttons": {
+      "next": "Suivant",
+      "back": "Retour",
+      "deploy": "Déployer maintenant",
+      "deploying": "Déploiement en cours..."
+    },
+    "regions": {
+      "usEast": "US Est (Virginie)",
+      "usWest": "US Ouest (Californie)",
+      "euWest": "UE Ouest (Irlande)",
+      "apSouth": "Asie-Pacifique (Singapour)"
+    }
+  }
+}
+

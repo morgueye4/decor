@@ -1,0 +1,243 @@
+{
+  "LoginForm": {
+    "welcome": "مرحباً بعودتك",
+    "loginTypes": "تسجيل الدخول باستخدام محفظتك أو حساب جوجل",
+    "loginWallet": "تسجيل الدخول باستخدام محفظتك",
+    "loginGoogle": "تسجيل الدخول باستخدام جوجل",
+    "orContinue": "أو المتابعة باستخدام",
+    "forgotPassword": "هل نسيت كلمة المرور؟",
+    "password": "كلمة المرور",
+    "noAccount": "ليس لديك حساب بعد؟",
+    "signUp": "إنشاء حساب",
+    "loginFailed": "فشل تسجيل الدخول",
+    "unexpectedError": "حدث خطأ غير متوقع",
+    "loggingIn": "جاري تسجيل الدخول..."
+  },
+  "SignupForm": {
+    "title": "إنشاء حسابك",
+    "description": "أدخل بريدك الإلكتروني أدناه لإنشاء حسابك",
+    "fullName": "الاسم الكامل",
+    "fullNamePlaceholder": "أحمد محمد",
+    "email": "البريد الإلكتروني",
+    "emailPlaceholder": "m@example.com",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد",
+    "passwordRequirement": "يجب أن تكون 8 أحرف على الأقل.",
+    "createAccount": "إنشاء حساب",
+    "alreadyHaveAccount": "هل لديك حساب بالفعل؟",
+    "signIn": "تسجيل الدخول",
+    "termsText": "بالنقر على متابعة، فإنك توافق على",
+    "termsOfService": "شروط الخدمة",
+    "and": "و",
+    "privacyPolicy": "سياسة الخصوصية",
+    "passwordMismatch": "كلمات المرور غير متطابقة",
+    "signupFailed": "فشل إنشاء الحساب",
+    "unexpectedError": "حدث خطأ غير متوقع",
+    "creatingAccount": "جاري إنشاء الحساب...",
+    "signupWithGoogle": "إنشاء حساب باستخدام جوجل"
+  },
+  "Navigation": {
+    "home": "الرئيسية",
+    "apps": "التطبيقات",
+    "dashboard": "لوحة التحكم",
+    "deploy": "نشر",
+    "automation": "الأتمتة",
+    "help": "المساعدة",
+    "decor": "نشر بسيط"
+  },
+  "Common": {
+    "logout": "تسجيل الخروج",
+    "language": "اللغة",
+    "login": "تسجيل الدخول",
+    "signup": "إنشاء حساب"
+  },
+  "Landing": {
+    "hero": {
+      "title": "انشر تطبيقات مفتوحة المصدر في دقائق",
+      "description": "لا حاجة لمعرفة DevOps. اختر من بين مئات التطبيقات المُعدة مسبقاً، انشر بنقرة واحدة وأدر كل شيء من لوحة تحكم بسيطة.",
+      "browseApps": "تصفح التطبيقات",
+      "getStarted": "ابدأ الآن"
+    },
+    "features": {
+      "oneClick": {
+        "title": "نشر بنقرة واحدة",
+        "description": "انشر WordPress و Ghost و Moodle وأكثر من 200 تطبيق فوراً. لا حاجة لملفات إعداد أو أوامر طرفية."
+      },
+      "managed": {
+        "title": "مُدار بالكامل",
+        "description": "تحديثات تلقائية، نسخ احتياطية، شهادات SSL ومراقبة. ركز على محتواك، نحن نتولى البنية التحتية."
+      },
+      "noSkills": {
+        "title": "بدون مهارات تقنية",
+        "description": "مصمم للمبدعين والشركات والفرق الذين يريدون تطبيقات قوية دون تعقيد إدارة الخوادم."
+      }
+    },
+    "cta": {
+      "title": "هل أنت مستعد للبدء؟",
+      "description": "انضم إلى آلاف المستخدمين الذين ينشرون ويديرون تطبيقاتهم بسهولة.",
+      "explore": "استكشف التطبيقات"
+    },
+    "softwareExamples": {
+      "title": "التطبيقات الشائعة",
+      "description": "انشر هذه التطبيقات بنقرة واحدة",
+      "deployNow": "انشر الآن",
+      "signupToDeploy": "سجل للنشر",
+      "viewAll": "عرض جميع التطبيقات"
+    },
+    "videoDemo": {
+      "title": "شاهد الفيديو التوضيحي",
+      "description": "تعلم كيفية نشر وإدارة تطبيقاتك في دقائق"
+    }
+  },
+  "Gallery": {
+    "title": "معرض التطبيقات",
+    "description": "اكتشف وانشر أكثر من 200 تطبيق مفتوح المصدر بنقرة واحدة. لا حاجة للإعداد، جاهز للاستخدام في دقائق.",
+    "search": "البحث عن التطبيقات...",
+    "showing": "عرض {count} تطبيق",
+    "showingPlural": "عرض {count} تطبيق",
+    "categories": {
+      "all": "الكل",
+      "cms": "أنظمة إدارة المحتوى",
+      "ecommerce": "التجارة الإلكترونية",
+      "education": "التعليم",
+      "productivity": "الإنتاجية",
+      "community": "المجتمع"
+    },
+    "cta": {
+      "title": "هل أنت مستعد للنشر؟",
+      "description": "أنشئ حسابك وابدأ نشر التطبيقات في دقائق.",
+      "getStarted": "ابدأ مجاناً"
+    }
+  },
+  "Dashboard": {
+    "title": "خدماتك",
+    "description": "إدارة ومراقبة تطبيقاتك المنشورة",
+    "deployNew": "نشر تطبيق جديد",
+    "search": "البحث عن الخدمات...",
+    "noServices": "لم يتم العثور على خدمات",
+    "noServicesDescription": "ابدأ بنشر تطبيقك الأول",
+    "adjustSearch": "حاول تعديل مصطلحات البحث",
+    "deployFirst": "انشر تطبيقك الأول",
+    "quickOverview": "نظرة سريعة",
+    "servicesLive": "الخدمات النشطة",
+    "currentlyDeploying": "قيد النشر حالياً",
+    "averageUptime": "متوسط وقت التشغيل"
+  },
+  "Dashboard": {
+    "title": "خدماتك",
+    "description": "إدارة ومراقبة تطبيقاتك المنشورة",
+    "deployNewApp": "نشر تطبيق جديد",
+    "searchPlaceholder": "البحث عن الخدمات...",
+    "noServicesFound": "لم يتم العثور على خدمات",
+    "adjustSearch": "حاول تعديل مصطلحات البحث",
+    "getStarted": "ابدأ بنشر تطبيقك الأول",
+    "deployFirstApp": "نشر تطبيقك الأول",
+    "quickOverview": "نظرة عامة سريعة",
+    "servicesLive": "الخدمات النشطة",
+    "currentlyDeploying": "قيد النشر حالياً",
+    "averageUptime": "متوسط وقت التشغيل"
+  },
+  "Gallery": {
+    "title": "معرض التطبيقات",
+    "description": "اكتشف ونشر أكثر من 200 تطبيق مفتوح المصدر بنقرة واحدة فقط. لا حاجة للإعداد، جاهز للاستخدام في دقائق.",
+    "searchPlaceholder": "البحث عن التطبيقات...",
+    "showing": "عرض",
+    "application": "تطبيق",
+    "applications": "تطبيقات",
+    "readyToDeploy": "هل أنت مستعد للنشر؟",
+    "ctaDescription": "أنشئ حسابك وابدأ في نشر التطبيقات في دقائق.",
+    "getStartedFree": "ابدأ مجاناً"
+  },
+  "ServiceOverview": {
+    "serviceNotFound": "الخدمة غير موجودة",
+    "backToDashboard": "العودة إلى لوحة التحكم",
+    "copiedTitle": "تم نسخ {label}!",
+    "copiedDescription": "تم نسخ {label} إلى الحافظة.",
+    "statusLive": "نشط",
+    "openApp": "فتح التطبيق",
+    "regenerateAccess": "إعادة إنشاء الوصول",
+    "removeService": "إزالة الخدمة",
+    "tabOverview": "نظرة عامة",
+    "tabAccess": "الوصول",
+    "tabEvents": "الأحداث الأخيرة",
+    "tabDomain": "النطاق",
+    "uptime": "وقت التشغيل",
+    "daysActive": "أيام نشطة",
+    "lastBackup": "آخر نسخة احتياطية",
+    "automaticBackups": "النسخ الاحتياطي التلقائي مفعّل",
+    "region": "المنطقة",
+    "lowLatency": "نشر منخفض الكمون",
+    "serviceInformation": "معلومات الخدمة",
+    "template": "النموذج",
+    "status": "الحالة",
+    "deployed": "تم النشر",
+    "daysAgo": "منذ أيام",
+    "serviceURL": "رابط الخدمة",
+    "accessCredentials": "بيانات الوصول",
+    "username": "اسم المستخدم",
+    "password": "كلمة المرور",
+    "show": "إظهار",
+    "hide": "إخفاء",
+    "credentialsWarning": "استخدم هذه البيانات للوصول إلى لوحة إدارة {template}. احتفظ بها آمنة ولا تشاركها مع مستخدمين غير مصرح لهم.",
+    "recentEvents": "الأحداث الأخيرة",
+    "customDomain": "نطاق مخصص",
+    "domainActive": "النطاق المخصص نشط ومُكوّن",
+    "dnsConfiguration": "تكوين DNS",
+    "noCustomDomain": "لا يوجد نطاق مخصص مُكوّن",
+    "currentlyAccessible": "خدمتك متاحة حالياً على {url}",
+    "configureDomain": "تكوين نطاق مخصص"
+  },
+  "NotFound": {
+    "message": "عذراً! الصفحة غير موجودة",
+    "returnHome": "العودة إلى الصفحة الرئيسية"
+  },
+  "Deploy": {
+    "backToDashboard": "العودة إلى لوحة التحكم",
+    "title": "نشر تطبيق جديد",
+    "description": "قم بتشغيل تطبيقك في خطوات بسيطة",
+    "steps": {
+      "chooseTemplate": "اختر نموذج",
+      "basicSetup": "الإعداد الأساسي",
+      "reviewLaunch": "المراجعة والإطلاق"
+    },
+    "template": {
+      "title": "اختر من النماذج",
+      "search": "البحث عن النماذج...",
+      "noResults": "لم يتم العثور على نماذج"
+    },
+    "setup": {
+      "title": "الإعداد الأساسي",
+      "serviceName": "اسم الخدمة",
+      "serviceNamePlaceholder": "مثال: مدونتي",
+      "serviceNameHelp": "سيتم استخدام هذا لتحديد خدمتك",
+      "region": "المنطقة",
+      "regionPlaceholder": "اختر منطقة",
+      "customDomain": "نطاق مخصص",
+      "customDomainPlaceholder": "yourdomain.com",
+      "customDomainHelp": "اختياري: استخدم اسم النطاق الخاص بك"
+    },
+    "review": {
+      "title": "المراجعة والإطلاق",
+      "template": "النموذج",
+      "serviceName": "اسم الخدمة",
+      "region": "المنطقة",
+      "domain": "النطاق",
+      "autogenerated": "تم إنشاؤه تلقائياً",
+      "deploymentTime": "الوقت المقدر للنشر: 2-5 دقائق",
+      "readyToDeploy": "هل أنت مستعد لنشر تطبيقك؟"
+    },
+    "buttons": {
+      "next": "التالي",
+      "back": "رجوع",
+      "deploy": "انشر الآن",
+      "deploying": "جاري النشر..."
+    },
+    "regions": {
+      "usEast": "الولايات المتحدة الشرقية (فيرجينيا)",
+      "usWest": "الولايات المتحدة الغربية (كاليفورنيا)",
+      "euWest": "أوروبا الغربية (أيرلندا)",
+      "apSouth": "آسيا والمحيط الهادئ (سنغافورة)"
+    }
+  }
+}
+
